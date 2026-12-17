@@ -25,7 +25,7 @@ async function adresYap(yol) {
   return `${AYAR.DB_URL}/${yol}.json`;
 }
 
-// ------------------------------------------------- B9: tek kapı (tekrar denemeli)
+// ------------------------------------------------- B1: tek kapı (tekrar denemeli)
 async function istekGonder(yontem, yol, veri) {
   const adres = await adresYap(yol);
   const secenek = { method: yontem, headers: { "Content-Type": "application/json" } };
